@@ -1,0 +1,6 @@
+@ApartmanAPI_HostAddress = http://localhost:5258
+
+GET {{ApartmanAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
