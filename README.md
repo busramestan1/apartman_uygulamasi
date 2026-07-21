@@ -79,9 +79,10 @@ Not: Eğer Android emülatör kullanıyorsanız, api_service.dart içindeki API 
 Kullanıcı şifreleri veritabanında düz metin olarak (plain-text) tutulmamaktadır. Tüm şifreler bcrypt algoritması ile şifrelenerek saklanmaktadır.
 
 Web tarayıcısı (Chrome) testleri için FastAPI tarafında CORSMiddleware yapılandırılmıştır.
-<img width="179" height="393" alt="image" src="https://github.com/user-attachments/assets/ef6eed64-7a91-4819-8c5a-42e64160735e" />
-<img width="169" height="383" alt="image" src="https://github.com/user-attachments/assets/ac4d6c0f-b874-41a8-9528-8cbc8c48b582" />
-<img width="174" height="387" alt="image" src="https://github.com/user-attachments/assets/afd5acc7-efe5-4f02-9cb3-922a4dbd7836" />
-<img width="172" height="382" alt="image" src="https://github.com/user-attachments/assets/d4ffe470-84d5-44f0-a1f1-9f27e29ac3e4" />
-<img width="183" height="403" alt="image" src="https://github.com/user-attachments/assets/d0e00252-1411-4980-8a09-a8de81b026fb" />
+<img width="253" height="571" alt="Ekran görüntüsü 2026-03-26 110120" src="https://github.com/user-attachments/assets/b9839e66-9da1-4337-8e34-dd476744957d" />
+<img width="254" height="563" alt="Ekran görüntüsü 2026-03-26 110002" src="https://github.com/user-attachments/assets/c47a958e-cfff-42e5-a08d-639ed3191ae6" />
+<img width="259" height="570" alt="Ekran görüntüsü 2026-03-26 105934" src="https://github.com/user-attachments/assets/79768705-9340-4b2e-b558-1c96a3909c14" />
+<img width="262" height="575" alt="Ekran görüntüsü 2026-03-26 105800" src="https://github.com/user-attachments/assets/05ba41c7-b2b7-4207-85b3-cd1650a18ef3" />
+<img width="259" height="575" alt="Ekran görüntüsü 2026-03-26 105631" src="https://github.com/user-attachments/assets/af1671ea-5971-4ffe-902a-c18999c355be" />
+
 
