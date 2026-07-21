@@ -1,0 +1,87 @@
+# 🏢 Apartman & Site Yönetim Sistemi
+
+Bu proje, apartman ve site yönetimini dijitalleştirmek, yöneticiler ile daire sakinleri arasındaki iletişimi güçlendirmek ve finansal takibi kolaylaştırmak amacıyla geliştirilmiş tam kapsamlı bir mobil uygulama ve API sistemidir.
+
+Başlangıçta .NET (C#) ile geliştirilen arka plan servisi, yüksek performans ve modern mimari hedeflenerek tamamen **Python (FastAPI)** altyapısına taşınmış, mobil arayüz ise **Flutter** ile tasarlanmıştır.
+
+## ✨ Öne Çıkan Özellikler
+
+Uygulama temel olarak iki farklı kullanıcı rolüne (Yönetici ve Sakin) hizmet etmektedir:
+
+### 👑 Yönetici (Admin) Paneli
+* **Kullanıcı Yönetimi:** Daire sakinleri ekleme, silme, güncelleme ve rol atama (Admin/Sakin).
+* **Finansal İşlemler:** Dairelere özel aidat ve fatura atama, bina ortak gider faturalarını (Kurye, Elektrik vb.) kayıt altına alma.
+* **Duyuru Sistemi:** Tüm siteye, belirli bir bloğa veya spesifik bir daireye özel duyuru yayınlama.
+* **Güvenlik Kameraları:** Site kameralarının RTSP linklerini sisteme ekleyip yönetebilme.
+* **Yönetici Bilgileri:** Daire sakinlerinin görebileceği IBAN, Banka ve İletişim bilgilerini güncelleme.
+
+### 🏠 Daire Sakini (User) Paneli
+* **Kişisel Finans:** Kendi dairesine ait aidat ve faturaları, geçmişe dönük ödeme durumlarını görüntüleme.
+* **Duyuru Takibi:** Yönetim tarafından paylaşılan genel veya dairesine özel duyuruları okuma.
+* **İletişim:** Yönetici iletişim bilgilerine ve IBAN numarasına kolayca erişme.
+* **Profil Yönetimi:** Şifre güvenliği ve kişisel bilgilerini düzenleme.
+
+---
+
+## 🛠️ Kullanılan Teknolojiler
+
+**Mobil Uygulama (Frontend):**
+* [Flutter](https://flutter.dev/) - Çapraz platform UI kütüphanesi
+* [Dart](https://dart.dev/) - Programlama dili
+* `http` - API haberleşmesi
+
+**Arka Plan (Backend):**
+* [Python 3.11+](https://www.python.org/)
+* [FastAPI](https://fastapi.tiangolo.com/) - Hızlı ve modern web framework
+* [SQLAlchemy](https://www.sqlalchemy.org/) - ORM veritabanı yönetimi
+* [Uvicorn](https://www.uvicorn.org/) - ASGI sunucu
+* `bcrypt` - Güvenli şifre hashleme
+
+**Veritabanı:**
+* Microsoft SQL Server (MSSQL)
+
+---
+
+## 🚀 Kurulum ve Çalıştırma
+
+Projeyi kendi bilgisayarınızda çalıştırmak için aşağıdaki adımları izleyebilirsiniz.
+
+### 1. Veritabanı (MSSQL) Kurulumu
+1. SQL Server Management Studio'yu (SSMS) açın ve yeni bir veritabanı oluşturun (Örn: `ApartmanDB`).
+2. API projesindeki `database.py` dosyasını açıp MSSQL bağlantı cümlenizi (`DATABASE_URL`) kendi sunucunuza göre güncelleyin.
+*(SQLAlchemy ve FastAPI, uygulama ilk çalıştığında tüm tabloları otomatik olarak oluşturacaktır).*
+
+### 2. Backend (FastAPI) Kurulumu
+Projeyi klonladıktan sonra API klasörüne gidin ve gerekli Python kütüphanelerini yükleyin:
+
+```bash
+cd apartman_api_python
+pip install fastapi uvicorn sqlalchemy pyodbc pydantic bcrypt
+Sunucuyu başlatmak için:
+
+Bash
+uvicorn main:app --reload
+(Sunucu varsayılan olarak http://127.0.0.1:8000 adresinde çalışacaktır. API dökümantasyonunu görmek için tarayıcıda http://127.0.0.1:8000/docs adresine gidebilirsiniz).
+
+3. Frontend (Flutter) Kurulumu
+Flutter klasörüne gidin ve bağımlılıkları indirin:
+
+Bash
+cd flutter_apartman_app
+flutter pub get
+Projeyi emülatörde veya tarayıcıda başlatın:
+
+Bash
+flutter run
+Not: Eğer Android emülatör kullanıyorsanız, api_service.dart içindeki API URL'sini 10.0.2.2:8000 olarak, Web kullanıyorsanız 127.0.0.1:8000 olarak ayarladığınızdan emin olun.
+
+🔒 Güvenlik Notları
+Kullanıcı şifreleri veritabanında düz metin olarak (plain-text) tutulmamaktadır. Tüm şifreler bcrypt algoritması ile şifrelenerek saklanmaktadır.
+
+Web tarayıcısı (Chrome) testleri için FastAPI tarafında CORSMiddleware yapılandırılmıştır.
+<img width="179" height="393" alt="image" src="https://github.com/user-attachments/assets/ef6eed64-7a91-4819-8c5a-42e64160735e" />
+<img width="169" height="383" alt="image" src="https://github.com/user-attachments/assets/ac4d6c0f-b874-41a8-9528-8cbc8c48b582" />
+<img width="174" height="387" alt="image" src="https://github.com/user-attachments/assets/afd5acc7-efe5-4f02-9cb3-922a4dbd7836" />
+<img width="172" height="382" alt="image" src="https://github.com/user-attachments/assets/d4ffe470-84d5-44f0-a1f1-9f27e29ac3e4" />
+<img width="183" height="403" alt="image" src="https://github.com/user-attachments/assets/d0e00252-1411-4980-8a09-a8de81b026fb" />
+
