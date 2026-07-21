@@ -1,3 +1,9 @@
+<img width="253" height="571" alt="Ekran görüntüsü 2026-03-26 110120" src="https://github.com/user-attachments/assets/b9839e66-9da1-4337-8e34-dd476744957d" />
+<img width="254" height="563" alt="Ekran görüntüsü 2026-03-26 110002" src="https://github.com/user-attachments/assets/c47a958e-cfff-42e5-a08d-639ed3191ae6" />
+<img width="259" height="570" alt="Ekran görüntüsü 2026-03-26 105934" src="https://github.com/user-attachments/assets/79768705-9340-4b2e-b558-1c96a3909c14" />
+<img width="262" height="575" alt="Ekran görüntüsü 2026-03-26 105800" src="https://github.com/user-attachments/assets/05ba41c7-b2b7-4207-85b3-cd1650a18ef3" />
+<img width="259" height="575" alt="Ekran görüntüsü 2026-03-26 105631" src="https://github.com/user-attachments/assets/af1671ea-5971-4ffe-902a-c18999c355be" />
+
 # 🏢 Apartman & Site Yönetim Sistemi
 
 Bu proje, apartman ve site yönetimini dijitalleştirmek, yöneticiler ile daire sakinleri arasındaki iletişimi güçlendirmek ve finansal takibi kolaylaştırmak amacıyla geliştirilmiş tam kapsamlı bir mobil uygulama ve API sistemidir.
@@ -79,10 +85,5 @@ Not: Eğer Android emülatör kullanıyorsanız, api_service.dart içindeki API 
 Kullanıcı şifreleri veritabanında düz metin olarak (plain-text) tutulmamaktadır. Tüm şifreler bcrypt algoritması ile şifrelenerek saklanmaktadır.
 
 Web tarayıcısı (Chrome) testleri için FastAPI tarafında CORSMiddleware yapılandırılmıştır.
-<img width="253" height="571" alt="Ekran görüntüsü 2026-03-26 110120" src="https://github.com/user-attachments/assets/b9839e66-9da1-4337-8e34-dd476744957d" />
-<img width="254" height="563" alt="Ekran görüntüsü 2026-03-26 110002" src="https://github.com/user-attachments/assets/c47a958e-cfff-42e5-a08d-639ed3191ae6" />
-<img width="259" height="570" alt="Ekran görüntüsü 2026-03-26 105934" src="https://github.com/user-attachments/assets/79768705-9340-4b2e-b558-1c96a3909c14" />
-<img width="262" height="575" alt="Ekran görüntüsü 2026-03-26 105800" src="https://github.com/user-attachments/assets/05ba41c7-b2b7-4207-85b3-cd1650a18ef3" />
-<img width="259" height="575" alt="Ekran görüntüsü 2026-03-26 105631" src="https://github.com/user-attachments/assets/af1671ea-5971-4ffe-902a-c18999c355be" />
 
 
